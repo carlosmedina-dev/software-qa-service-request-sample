@@ -1,0 +1,7 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local notes that should not be committed by accident
+*.local.md
