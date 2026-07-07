@@ -36,6 +36,7 @@ The sample system allows an external user to submit a service request through a 
 - [Traceability Matrix](docs/traceability-matrix.md)
 - [Bug Report Examples](docs/bug-report-examples.md)
 - [Release Readiness Checklist](docs/release-readiness-checklist.md)
+- [QA Workflow Walkthrough](docs/qa-workflow-walkthrough.md)
 
 ## Portfolio Positioning
 
